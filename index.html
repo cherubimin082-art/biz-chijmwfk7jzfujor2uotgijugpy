@@ -218,6 +218,19 @@ section{padding:72px 5vw}
 .feat-check{justify-self:center;color:var(--cyan-text);font-weight:800;font-size:1rem}
 .feat-dash{justify-self:center;color:var(--text-2);font-weight:700}
 @media(max-width:520px){.feat-row{grid-template-columns:1.6fr 1fr 1fr;padding:12px 14px;gap:6px}.feat-row span:first-child{font-size:.78rem}}
+/* PAYMENT PLAN */
+.pay-milestones{max-width:820px;margin:28px auto 0;display:flex;flex-direction:column;gap:12px}
+.pay-step{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--cyan);border-radius:8px;padding:14px 18px;font-size:.88rem;color:var(--text);line-height:1.6}
+.pay-step b{color:var(--cyan-text)}
+.pay-table-wrap{overflow-x:auto;max-width:720px;margin:28px auto 0}
+.pay-table{min-width:560px;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.pay-row{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:8px;padding:14px 18px;border-bottom:1px solid var(--border);align-items:center}
+.pay-row:last-child{border-bottom:none}
+.pay-row.pay-head{background:var(--bg-2);font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-2)}
+.pay-row span:first-child{font-weight:700;color:var(--text);font-size:.86rem}
+.pay-amt{justify-self:center;font-weight:700;color:var(--text);font-size:.86rem}
+.pay-total{justify-self:center;color:var(--cyan-text);font-weight:800;font-size:.9rem}
+.pay-note{max-width:720px;margin:14px auto 0;text-align:center;font-size:.76rem;color:var(--text-2)}
 /* CAREER / C2P */
 .career-bg{background:var(--bg-2)}
 .career-h3{font-size:1.1rem;font-weight:800;color:var(--text);margin-bottom:22px;text-align:center}
@@ -382,7 +395,7 @@ footer{background:var(--bg);color:var(--text-2);padding:32px 5vw;text-align:cent
     <div class="sec-center" data-r>
       <p class="sec-eyebrow">Curriculum</p>
       <h2 class="sec-h2">Course Details</h2>
-      <p class="sec-sub">Six structured tracks, from fundamentals to real-time projects</p>
+      <p class="sec-sub">Seven structured tracks, from fundamentals to real-time projects</p>
     </div>
 
     <div class="course-tabs" data-r>
@@ -392,6 +405,7 @@ footer{background:var(--bg);color:var(--text-2);padding:32px 5vw;text-align:cent
       <button class="course-tab" data-course="api">API Testing</button>
       <button class="course-tab" data-course="cicd">CI/CD Integration</button>
       <button class="course-tab" data-course="ai">AI &amp; LLM-Assisted Automation</button>
+      <button class="course-tab" data-course="rf">Robot Framework with Playwright</button>
     </div>
 
     <!-- Playwright with Python -->
@@ -464,6 +478,17 @@ footer{background:var(--bg);color:var(--text-2);padding:32px 5vw;text-align:cent
       <div class="ai-callout">
         <div class="eq">Human Tester + Automation Knowledge + AI/LLM = Faster Engineering</div>
         <p>AI is not positioned to generate an entire automation framework on its own &mdash; it's taught as a force-multiplier for a skilled tester, making the course practical and industry-oriented.</p>
+      </div>
+    </div>
+
+    <!-- Robot Framework with Playwright -->
+    <div class="course-panel" id="course-rf" data-r>
+      <div class="module-acc">
+        <div class="module-item open"><button class="module-head">Module 1 &mdash; Introduction &amp; Environment Setup</button><div class="module-body"><div class="module-body-in"><span class="topic-pill">Introduction to Robot Framework and Playwright</span><span class="topic-pill">Robot Framework architecture and execution flow</span><span class="topic-pill">Python fundamentals required for automation</span><span class="topic-pill">Installing Python, Node.js and dependencies</span><span class="topic-pill">VS Code setup and configuration</span><span class="topic-pill">Browser Library installation and setup</span><span class="topic-pill">Creating and executing the first automation test</span></div></div></div>
+        <div class="module-item"><button class="module-head">Module 2 &mdash; Robot Framework Fundamentals</button><div class="module-body"><div class="module-body-in"><span class="topic-pill">Test cases, test suites and test files</span><span class="topic-pill">Variables and variable types</span><span class="topic-pill">Built-in and user-defined keywords</span><span class="topic-pill">Resource files and variable files</span><span class="topic-pill">Test setup and teardown</span><span class="topic-pill">Tags, assertions and validations</span><span class="topic-pill">Reusable keyword implementation</span></div></div></div>
+        <div class="module-item"><button class="module-head">Module 3 &mdash; Playwright Browser Library</button><div class="module-body"><div class="module-body-in"><span class="topic-pill">Browser Library architecture and integration</span><span class="topic-pill">Browser, context and page management</span><span class="topic-pill">Locators and element identification</span><span class="topic-pill">CSS, XPath and role-based locators</span><span class="topic-pill">Click, fill, select and keyboard operations</span><span class="topic-pill">Auto-waiting and synchronization</span><span class="topic-pill">Assertions and dynamic web element handling</span></div></div></div>
+        <div class="module-item"><button class="module-head">Module 4 &mdash; Advanced Web Automation</button><div class="module-body"><div class="module-body-in"><span class="topic-pill">Dropdowns, checkboxes and radio buttons</span><span class="topic-pill">Alerts and browser dialogs</span><span class="topic-pill">Frames and iframes</span><span class="topic-pill">Multiple tabs and windows</span><span class="topic-pill">File upload and download</span><span class="topic-pill">Web tables and dynamic elements</span><span class="topic-pill">Shadow DOM handling</span><span class="topic-pill">Authentication and session management</span></div></div></div>
+        <div class="module-item"><button class="module-head">Module 5 &mdash; Automation Framework Development</button><div class="module-body"><div class="module-body-in"><span class="topic-pill">Framework architecture and design</span><span class="topic-pill">Page Object Model (POM) implementation</span><span class="topic-pill">Reusable keywords and custom Python libraries</span><span class="topic-pill">Data-driven testing</span><span class="topic-pill">Test data and configuration management</span><span class="topic-pill">Exception handling and logging</span><span class="topic-pill">Reports, screenshots and debugging</span><span class="topic-pill">Real-time end-to-end automation framework development</span></div></div></div>
       </div>
     </div>
 
@@ -590,6 +615,26 @@ footer{background:var(--bg);color:var(--text-2);padding:32px 5vw;text-align:cent
         <div class="feat-row"><span>Mock interview guidance</span><span class="feat-dash">&mdash;</span><span class="feat-check">&#10003;</span></div>
         <div class="feat-row"><span>ATS resume assistance</span><span class="feat-dash">&mdash;</span><span class="feat-check">&#10003;</span></div>
       </div>
+
+      <div class="sec-center" style="margin-top:48px;margin-bottom:0">
+        <p class="sec-eyebrow">Payment Plan</p>
+        <h2 class="sec-h2">Payment Milestones</h2>
+        <p class="sec-sub">Fees can be paid in 3 instalments, staged with your training progress</p>
+      </div>
+      <div class="pay-milestones">
+        <div class="pay-step"><b>Stage 1 &mdash; Initial Registration:</b> Pay the initial instalment at the time of joining to confirm your enrolment and begin training.</div>
+        <div class="pay-step"><b>Stage 2 &mdash; Fundamentals Completion:</b> Pay the second instalment after completing the basic concepts and before proceeding to core Playwright training.</div>
+        <div class="pay-step"><b>Stage 3 &mdash; Advanced Training:</b> Pay the remaining balance before starting advanced automation concepts and framework development.</div>
+      </div>
+
+      <div class="pay-table-wrap">
+        <div class="pay-table">
+          <div class="pay-row pay-head"><span>Package</span><span style="justify-self:center">Joining</span><span style="justify-self:center">Fundamentals</span><span style="justify-self:center">Advanced</span><span style="justify-self:center">Total</span></div>
+          <div class="pay-row"><span>Standard</span><span class="pay-amt">&#8377;2,500</span><span class="pay-amt">&#8377;5,500</span><span class="pay-amt">&#8377;2,500</span><span class="pay-total">&#8377;10,500</span></div>
+          <div class="pay-row"><span>Premium</span><span class="pay-amt">&#8377;3,000</span><span class="pay-amt">&#8377;6,500</span><span class="pay-amt">&#8377;3,000</span><span class="pay-total">&#8377;12,500</span></div>
+        </div>
+      </div>
+      <p class="pay-note">The 25% / 50% / 25% split represents the payment stages; amounts above are rounded for convenience, with the balance adjusted in the instalments.</p>
 
       <div style="text-align:center;margin-top:28px">
         <p class="course-intro" style="margin-bottom:18px">For more details, call or send an enquiry.</p>
